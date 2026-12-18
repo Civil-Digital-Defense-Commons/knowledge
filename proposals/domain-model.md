@@ -53,9 +53,9 @@ relationships between classes, not a chain that every record must complete.
 
 ```mermaid
 flowchart TD
-    P["CDP · Profile"] -->|suggestsActivity| A["CDAC · Activity"]
-    P -->|suggestsContext| X["CDX · Context"]
-    A -->|usesAsset| B["CDA · Asset"]
+    P["CDP · Profile"] -->|associatedWithActivity| A["CDAC · Activity"]
+    P -->|associatedWithContext| X["CDX · Context"]
+    A -->|involvesAsset| B["CDA · Asset"]
     X -->|makesRelevant| B
     S["CDRS · Risk Scenario"] -->|involvesAsset| B
     S -->|duringActivity| A
@@ -82,9 +82,9 @@ share a target. The field names are working terms, not published RDF IRIs.
 
 | Source | Predicate           | Target | Count | Assertion                                         |
 | ------ | ------------------- | ------ | ----- | ------------------------------------------------- |
-| CDP    | `suggestsActivity`  | CDAC   | 0..*  | Offer this activity for consideration.            |
-| CDP    | `suggestsContext`   | CDX    | 0..*  | Ask whether this condition applies.               |
-| CDAC   | `usesAsset`         | CDA    | 1..*  | The activity involves this asset.                 |
+| CDP    | `associatedWithActivity` | CDAC | 0..* | The activity is relevant to the profile, not assumed of every individual. |
+| CDP    | `associatedWithContext`  | CDX  | 0..* | The condition can be relevant without being true of every individual. |
+| CDAC   | `involvesAsset`          | CDA  | 1..* | The activity uses, creates, handles, or otherwise involves this asset. |
 | CDX    | `makesRelevant`     | CDA    | 0..*  | The condition makes this asset worth considering. |
 | CDRS   | `involvesAsset`     | CDA    | 1..*  | The asset is at stake in this situation.          |
 | CDRS   | `duringActivity`    | CDAC   | 0..*  | The situation can arise during this activity.     |
@@ -103,9 +103,12 @@ share a target. The field names are working terms, not published RDF IRIs.
 
 Additional rules:
 
-- A reviewed profile suggests at least one activity **or** context. A reviewed
+- A reviewed profile is associated with at least one activity **or** context. A reviewed
   countermeasure mitigates a weakness **or** reduces exposure in a scenario;
-  both routes can coexist.
+  both routes can coexist. Applications decide separately whether to use
+  profile associations to suggest questions.
+- `involvesAsset` has one meaning for both activities and scenarios. Its
+  source may be either class; using it does not make a record both.
 - Record each assertion once. Compute reverse lookups from the graph. Do not
   treat a path as a new assertion: a measure addressing a weakness is a
   **candidate** for related scenarios, not necessarily suitable for every one.
