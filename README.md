@@ -29,6 +29,8 @@ CyberPapayas is the founding project and an intended first user.
 - [Read the charter](CHARTER.md) for our purpose and commitments.
 - [See how decisions are made](GOVERNANCE.md), including how meetings feed
   into the public record.
+- [Explore the proposed domain model](proposals/domain-model.md), including
+  a relationship diagram and examples of deliberate and accidental harm.
 - [Follow the roadmap](ROADMAP.md) for the proposed catalogs and milestones.
 - [Read the repository instructions](AGENTS.md) if you use a coding agent.
 

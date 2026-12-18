@@ -13,6 +13,10 @@ without installing CyberPapayas. This is a plan, not a release schedule.
 
 ## 2. Define the domain
 
+- [x] Draft the [domain model](proposals/domain-model.md) for discussion.
+- [ ] Open the scope discussion, assign a CDIP number, and review the draft
+  against the worked examples before adopting the relationship rules.
+
 The working catalog names use the **Civil Digital** prefix. The questions
 below explain the role of each catalog; they are not questionnaire wording.
 
