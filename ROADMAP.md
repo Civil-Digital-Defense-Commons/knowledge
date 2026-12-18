@@ -1,0 +1,64 @@
+# Roadmap
+
+Our first goal is a small, verifiable collection that someone can reuse
+without installing CyberPapayas. This is a plan, not a release schedule.
+
+## 1. Establish the commons
+
+- [x] Create the repository with a CC0 1.0 dedication.
+- [x] Draft the charter, contribution guide, and interim governance process.
+- [ ] Invite community review, document the outcome, and identify maintainers.
+- [ ] Agree on a public credit and citation process that respects anonymity.
+- [ ] Define how to preserve releases independently of the primary host.
+
+## 2. Define the domain
+
+The working catalog names use the **Civil Digital** prefix. The questions
+below explain the role of each catalog; they are not questionnaire wording.
+
+| ID | English term | Español | Guiding question |
+|---|---|---|---|
+| CDP | Profile | Perfil | Who am I? |
+| CDAC | Activity | Actividad | What do I do? |
+| CDX | Context | Contexto | Under what conditions do I do it? |
+| CDA | Asset | Activo | What do I need to protect? |
+| CDTA | Threat Actor | Actor de amenaza | Who could cause harm? |
+| CDT | Threat | Amenaza | What could happen? |
+| CDAP | Attack Pattern | Patrón de ataque | How could someone do it? |
+| CDW | Weakness | Debilidad | What weakness could be exploited? |
+| CDC | Countermeasure | Contramedida | How can I reduce exposure? |
+| CDIR | Incident Response | Respuesta a incidentes | What can I do if it happens? |
+| CDRS | Risk Scenario | Escenario de riesgo | How could this happen in a specific situation? |
+| CDI | Impact | Impacto | What harm could result, and to whom? |
+
+- [ ] Define relationships, their direction, and which are optional. Include
+  accidental loss as a scenario that may have no threat actor.
+- [ ] Distinguish potential harms from severity and likelihood ratings made
+  by a person in a particular assessment. Keep individual answers out of the data.
+- [ ] Define persistent identifiers, a durable namespace, and rules for
+  corrections, retirement, replacement, and backward compatibility.
+- [ ] Document language tags, source provenance, translation status, and review
+  status. Test with a Spanish source and an English translation.
+
+## 3. Pilot the first three catalogs
+
+- [ ] Inventory CyberPapayas assets, weaknesses, and countermeasures. Verify
+  provenance and permission for CC0 redistribution before importing material.
+- [ ] Preserve existing CDA, CDW, and CDC identifiers. Document mappings for
+  legacy keys and references that point outside the pilot.
+- [ ] Define a JSON-LD context and RDF vocabulary. Compare a small linked
+  example with its original meaning before migrating the full catalogs.
+- [ ] Check document structure with JSON Schema and graph constraints with
+  SHACL. Detect duplicate identifiers, missing targets, and wrong target types.
+- [ ] Test coverage queries, including countermeasures linked through risk
+  scenarios rather than directly through weaknesses.
+
+## 4. Publish and test reuse
+
+- [ ] Publish reviewed, versioned JSON-LD and Turtle distributions with
+  provenance, license, changelog, citation guidance, and reproducible checks.
+- [ ] Provide example SPARQL queries and an accessible graph explorer.
+- [ ] Verify that CyberPapayas and an independent example can use the same
+  release without relying on private files or application-specific logic.
+- [ ] Prioritize further catalogs with community feedback and evidence from
+  the pilot. Record substantial decisions through [CDIPs](GOVERNANCE.md).
