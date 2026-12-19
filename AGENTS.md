@@ -22,3 +22,19 @@
 - For documentation, check relative links, terminology, and the diff. For data
   changes, run available schema and graph checks and report missing validation.
   This founding repository has no build or test command yet.
+
+## Design principles
+
+- Model what is necessary, not everything that is possible. State the reuse
+  case before adding a catalog or relationship. Apply the
+  [six-way design rule](README.md#design-principles): reusable concepts are
+  entities, characteristics are attributes, and explicit links are relationships.
+  Leave filters, individual assessments, and inferred conclusions to consumers.
+- Treat available time, budget, and technical experience as application filters,
+  never as catalogs or CDX records. Distinguish a measure's prerequisites from
+  a person's resources. Do not invent costs, durations, or skill ratings.
+- Use CDX for circumstances that characterize a risk scenario. Connect context
+  to assets through scenarios, not by importing questionnaire selection rules.
+- Split countermeasures when prerequisites, protection, or verification differ.
+  Preserve source identifiers and mark proposed mappings for review. Do not
+  imply that alternatives are cumulative or offer equal protection.

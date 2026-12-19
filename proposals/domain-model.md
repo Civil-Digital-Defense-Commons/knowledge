@@ -29,7 +29,7 @@ the question each class answers.
 | ------------------------ | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
 | CDP · Profile            | A starting point for suggesting relevant questions, never a claim about an individual.                | Community reporter                                 |
 | CDAC · Activity          | Something a person or group does.                                                                     | Recording an interview                             |
-| CDX · Context            | A condition under which an activity takes place.                                                      | Using a shared device                              |
+| CDX · Context            | A circumstance that helps explain how a risk arises or whom it could harm.                           | Using a shared device                              |
 | CDA · Asset              | Information, access, resources, or capabilities worth protecting.                                     | Original interview recordings                      |
 | CDTA · Threat Actor      | A category of potential actors defined by relevant behavior, intent, or access.                       | Someone with physical access to a shared device    |
 | CDT · Threat             | A possible adverse event, deliberate or accidental.                                                   | Unauthorized disclosure                            |
@@ -46,6 +46,41 @@ impact explains why it matters and to whom. The same action can serve
 different purposes: testing a backup beforehand is prevention, while
 restoring it after a loss is response.
 
+## Context and application filters
+
+Sharing a device, working in public, handling confidential information, or
+living under political surveillance can change the meaning of a risk scenario.
+Sharing a device is a context; leaving a private session open is a weakness.
+To find assets at stake in a context, follow `inContext` backwards to a
+scenario and then `involvesAsset` to its assets. Keep legacy context-to-asset
+shortcuts in the questionnaire, outside the public graph.
+
+Available time, budget, and technical experience help a person choose a
+measure. They are application filters, not catalogs or CDX entries. A measure
+can describe its prerequisites without recording anyone's resources. For
+example, needing a compatible security key does not imply a purchase if one
+is already available. Missing cost information does not mean zero cost.
+
+## Choosing a countermeasure
+
+The [three draft records](authentication-options.json) illustrate alternatives
+for `CDW-018` (single-factor access). The source link from `CDC-004` to
+`CDW-018` remains intact. The new keys are local to this example, not
+permanent catalog IDs. The first two refine the source recommendation; the
+third is a proposed addition. Review each mapping before migration.
+
+| Choice | What distinguishes it | What to check |
+|---|---|---|
+| Password plus authenticator app (TOTP) | A time-based code can be phished. | The service requires the code after the password. |
+| External FIDO2 security key | Requires a compatible physical key. | The service verifies the key as a second factor or requires local user verification for passwordless access. |
+| Passkey on a device or in a credential manager | Uses an existing supported authenticator rather than a separate key. | The service requires user verification, such as a device PIN or biometric. |
+
+A physical security key can also hold a passkey. These choices distinguish
+setup paths, not mutually exclusive protocols. In this example, a passkey
+without required user verification is insufficient evidence of multiple
+factors. Check other enabled sign-in paths before concluding that single-factor
+access is gone. A budget filter should not imply that TOTP is phishing-resistant.
+
 ## Relationship map
 
 Read each arrow as a sentence from source to target. These are possible
@@ -56,7 +91,6 @@ flowchart TD
     P["CDP · Profile"] -->|associatedWithActivity| A["CDAC · Activity"]
     P -->|associatedWithContext| X["CDX · Context"]
     A -->|involvesAsset| B["CDA · Asset"]
-    X -->|makesRelevant| B
     S["CDRS · Risk Scenario"] -->|involvesAsset| B
     S -->|duringActivity| A
     S -->|inContext| X
@@ -85,7 +119,6 @@ share a target. The field names are working terms, not published RDF IRIs.
 | CDP    | `associatedWithActivity` | CDAC | 0..* | The activity is relevant to the profile, not assumed of every individual. |
 | CDP    | `associatedWithContext`  | CDX  | 0..* | The condition can be relevant without being true of every individual. |
 | CDAC   | `involvesAsset`          | CDA  | 1..* | The activity uses, creates, handles, or otherwise involves this asset. |
-| CDX    | `makesRelevant`     | CDA    | 0..*  | The condition makes this asset worth considering. |
 | CDRS   | `involvesAsset`     | CDA    | 1..*  | The asset is at stake in this situation.          |
 | CDRS   | `duringActivity`    | CDAC   | 0..*  | The situation can arise during this activity.     |
 | CDRS   | `inContext`         | CDX    | 0..*  | This condition is relevant to the scenario.       |

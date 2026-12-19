@@ -22,6 +22,25 @@ We want to describe these connections once so a community workshop, a
 diagnostic tool, and a researcher can each use them in different ways.
 CyberPapayas is the founding project and an intended first user.
 
+## Design principles
+
+**Model what is necessary, not everything that is possible.** Before adding a
+catalog or a relationship, identify a real question it helps someone answer.
+
+| If it describes… | Represent it as… | Example |
+|---|---|---|
+| A reusable concept with its own identity | Entity | A countermeasure |
+| A characteristic of one entity | Attribute | Equipment needed to carry it out |
+| An explicit connection between entities | Relationship | A measure mitigates a weakness |
+| A person's preferences or available resources | Application filter | Available time, budget, or technical experience |
+| A person's judgment about a situation | Assessment | Perceived severity |
+| A conclusion derived from other facts | Inference | A candidate measure for a related scenario |
+
+Keep the graph small enough for contributors to review. Record a relationship
+once and compute reverse lookups. Split recommendations when their requirements,
+protection, or verification steps differ enough to change someone's choice.
+See the [authentication example](proposals/domain-model.md#choosing-a-countermeasure).
+
 ## Get involved
 
 - [Share a suggestion, correction, or translation](CONTRIBUTING.md). You can
