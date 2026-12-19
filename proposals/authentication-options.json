@@ -1,0 +1,35 @@
+{
+  "status": "draft",
+  "source": "CyberPapayas CDC-004",
+  "proposedTarget": "CDW-018",
+  "relationship": "mitigates",
+  "alternatives": [
+    {
+      "key": "password-and-totp",
+      "title": "Require a password and a time-based one-time code",
+      "requires": ["Service with TOTP support", "Compatible authenticator app"],
+      "action": "Enroll the app in the account's security settings and confirm a generated code.",
+      "check": "Verify that a fresh sign-in requires both the password and the code.",
+      "phishingResistant": false,
+      "reference": "https://www.rfc-editor.org/rfc/rfc6238"
+    },
+    {
+      "key": "external-fido2-key",
+      "title": "Use an external FIDO2 security key",
+      "requires": ["Service with security key support", "Compatible physical key and device"],
+      "action": "Register the key as a second factor or as a passkey with required user verification.",
+      "check": "Verify that signing in requires the key plus a password or local user verification. Touch alone does not verify identity.",
+      "phishingResistant": true,
+      "reference": "https://www.w3.org/TR/webauthn-2/"
+    },
+    {
+      "key": "device-or-manager-passkey",
+      "title": "Use a passkey on a device or in a credential manager",
+      "requires": ["Service requiring passkey user verification", "Compatible device or credential manager"],
+      "action": "Create a passkey with the supported device or credential manager.",
+      "check": "Verify that the service requires user verification for this sign-in path, for example with a device PIN or biometric.",
+      "phishingResistant": true,
+      "reference": "https://fidoalliance.org/passkeys/"
+    }
+  ]
+}
