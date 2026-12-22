@@ -23,6 +23,22 @@
   changes, run available schema and graph checks and report missing validation.
   This founding repository has no build or test command yet.
 
+## Session continuity
+
+- When resuming work, read [HANDOFF.md](HANDOFF.md), check `git status`,
+  then `beans list -s in-progress`. If none apply, use `beans list --ready`.
+  Read only relevant tasks with `beans show <id>` and follow their links.
+  Without the CLI, read `.beans/` Markdown and check blockers manually.
+- Use Beans for operational status and dependencies. Before starting a task,
+  check ownership and blockers, then `beans update <id> -s in-progress`.
+  On pause, replace the task's progress, checks, blockers, and next action
+  rather than appending chat logs. Mark verified work `completed`.
+- After meaningful progress, refresh `HANDOFF.md` for humans in English.
+  Replace stale text; keep it under 40 lines. Include the date, current
+  focus, one next action, and a relative link to the relevant bean.
+  Link to decisions and criteria; do not copy task lists or personal data.
+  Check links after moving or archiving tasks.
+
 ## Modular documentation and context
 
 - Give each document one purpose. Split independently maintained topics

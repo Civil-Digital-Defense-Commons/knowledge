@@ -43,6 +43,9 @@ See the [authentication example](proposals/domain-model.md#choosing-a-countermea
 
 ## Get involved
 
+- [Pick up where we left off](HANDOFF.md). Work items live in [.beans/](.beans/)
+  as Markdown files. Use [Beans](https://github.com/hmans/beans) to manage
+  them from the repository root, or read them in any text editor.
 - [Share a suggestion, correction, or translation](CONTRIBUTING.md). You can
   participate in your own language without writing code.
 - [Read the charter](CHARTER.md) for our purpose and commitments.
