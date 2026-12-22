@@ -57,7 +57,7 @@ below explain the role of each catalog; they are not questionnaire wording.
 Follow the [MVP 1 scope](ARCHITECTURE.md#mvp-1-scope). The [consumer plan](https://github.com/CyberPapayas/cyberpapayas.github.io/blob/main/ROADMAP.md#diagnostic-development-plan)
 is an external use case, not an implementation task here.
 
-- [ ] Show one complete profile-to-vector chain in a single inline JSON-LD
+- [x] Show one complete profile-to-vector chain in a single inline JSON-LD
   graph. Trace all three links by ID and show the resulting asset–vector
   pair. Reject examples that require parsing IDs or introducing other
   domain types. Review terms, context, identifiers and validation with a

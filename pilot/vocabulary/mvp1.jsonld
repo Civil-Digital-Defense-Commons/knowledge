@@ -1,0 +1,55 @@
+{
+  "@context": {
+    "v": "https://example.invalid/mvp1/terms/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  },
+  "@graph": [
+    {
+      "@id": "v:CDP",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "v:CDAC",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "v:CDA",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "v:CDAV",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "v:associatedWithActivity",
+      "@type": "rdf:Property",
+      "rdfs:domain": {
+        "@id": "v:CDP"
+      },
+      "rdfs:range": {
+        "@id": "v:CDAC"
+      }
+    },
+    {
+      "@id": "v:involvesAsset",
+      "@type": "rdf:Property",
+      "rdfs:domain": {
+        "@id": "v:CDAC"
+      },
+      "rdfs:range": {
+        "@id": "v:CDA"
+      }
+    },
+    {
+      "@id": "v:potentiallyExposedThrough",
+      "@type": "rdf:Property",
+      "rdfs:domain": {
+        "@id": "v:CDA"
+      },
+      "rdfs:range": {
+        "@id": "v:CDAV"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "@context": {
+    "v": "https://example.invalid/mvp1/terms/",
+    "sh": "http://www.w3.org/ns/shacl#"
+  },
+  "@graph": [
+    {
+      "@type": "sh:NodeShape",
+      "sh:targetSubjectsOf": {
+        "@id": "v:associatedWithActivity"
+      },
+      "sh:class": {
+        "@id": "v:CDP"
+      },
+      "sh:property": {
+        "sh:path": {
+          "@id": "v:associatedWithActivity"
+        },
+        "sh:nodeKind": {
+          "@id": "sh:IRI"
+        },
+        "sh:class": {
+          "@id": "v:CDAC"
+        }
+      }
+    },
+    {
+      "@type": "sh:NodeShape",
+      "sh:targetSubjectsOf": {
+        "@id": "v:involvesAsset"
+      },
+      "sh:class": {
+        "@id": "v:CDAC"
+      },
+      "sh:property": {
+        "sh:path": {
+          "@id": "v:involvesAsset"
+        },
+        "sh:nodeKind": {
+          "@id": "sh:IRI"
+        },
+        "sh:class": {
+          "@id": "v:CDA"
+        }
+      }
+    },
+    {
+      "@type": "sh:NodeShape",
+      "sh:targetSubjectsOf": {
+        "@id": "v:potentiallyExposedThrough"
+      },
+      "sh:class": {
+        "@id": "v:CDA"
+      },
+      "sh:property": {
+        "sh:path": {
+          "@id": "v:potentiallyExposedThrough"
+        },
+        "sh:nodeKind": {
+          "@id": "sh:IRI"
+        },
+        "sh:class": {
+          "@id": "v:CDAV"
+        }
+      }
+    }
+  ]
+}

@@ -63,6 +63,25 @@ neither option changes the need for identifiable vector nodes here.
    validation rules, license and changelog. Consumers pin a version and
    adapt it locally. No package name, registry or release is implied.
 
+### Reviewed MVP 1 conventions
+
+Use fictional records only. Reserve the provisional namespace
+`https://example.invalid/mvp1/id/` for identifiers such as `CDP-001`,
+`CDAC-001`, `CDA-001` and `CDAV-001`. Vocabulary terms use
+`https://example.invalid/mvp1/terms/`. Keep original CyberPapayas
+catalogs unchanged.
+
+Keep the JSON-LD catalogs, versioned local context, RDF vocabulary,
+JSON Schema and SHACL shapes in separate files. Define labels and
+descriptions with JSON-LD language maps (`@container: @language`) and
+provide English and Spanish entries.
+
+All three relationships in [MVP 1 scope](#mvp-1-scope) support many-to-many
+links. Check identifier uniqueness across catalogs before expansion.
+Resolve every reference against the combined records and verify its target
+type. Exercise multiple targets per source and shared targets across
+sources without duplicating records.
+
 ## Decision and review boundaries
 
 - Before implementing a new contract, present the proposed terms, namespace,
