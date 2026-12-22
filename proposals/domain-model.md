@@ -7,6 +7,58 @@ Public review has not started. Allow at least 14 calendar days after opening
 the formal proposal and obtain independent review under [governance](../GOVERNANCE.md).
 Feedback, decision, rationale, and dissent: pending.
 
+## Design checkpoint 2026-12-21
+
+This records the founding design discussion, not a community vote. The
+diagram and table below contain **17 proposed relationship rules** across
+12 working classes. Only the three positive rules listed here have been
+explicitly confirmed in the relationship review.
+
+### Working decisions
+
+| Review item | Decision |
+|---|---|
+| 1.01 | CDP `associatedWithActivity` CDAC, 0..* |
+| 1.02 | CDP `associatedWithContext` CDX, 0..* |
+| 1.03 | CDAC `involvesAsset` CDA, 1..* |
+| 1.04 | Omit a direct CDX → CDA link. Context characterizes the situation. |
+| 2.01 | Omit direct CDTA → CDAP attribution. |
+| 2.05 | Omit a direct CDT → CDA link for now. The later proposal to associate weaknesses with an asset–threat pair remains open. |
+
+- Follow the [design principles](../README.md#design-principles). Available
+  time, budget, and technical experience are application filters.
+- Distinguish TOTP, external FIDO2 keys, and device or manager passkeys as
+  setup choices. The example records and permanent identifiers remain drafts.
+- Keep personal answers and scores outside shared knowledge. The intended
+  risk view uses asset (X), estimated risk (Y), and attack vector (Z).
+  This is a visualization goal, not a new catalog decision.
+
+### Open questions, in review order
+
+1. **Scenario identity.** Does CDRS describe a reusable situation, an
+   asset–threat pair, or a combination assembled during diagnosis? Test two
+   ways to access the same inbox: an unlocked phone and a fraudulent request.
+   Can both retain distinct weaknesses and ratings? Decide which links need
+   explicit scope and whether a scenario needs a primary asset or threat.
+2. **Threats and exposure.** Review 2.02 (pattern → threat), 2.03 (pattern →
+   weakness), and 2.04 (weakness → asset), including their cardinalities.
+   Decide how to represent an unknown actor, accidental events, and a
+   weakness that has not been checked. Separate profile-based suggestions
+   from claims about people or adversaries.
+3. **Countermeasure effects.** Test `mitigates`, `reducesLikelihoodOf`,
+   `limits`, and the draft `reducesExposureIn` against a transfer limit and
+   a backup. Decide what belongs on a measure versus its use in a scenario.
+   Do not define a weakness solely as the absence of a preferred solution.
+4. **Assessment.** Define the baseline for inherent risk and the measures
+   assumed for residual risk. Decide how to display multiple assessments
+   at one coordinate, missing ratings, and events without an attack vector.
+5. **Vectors and dependencies.** Decide whether a vector needs a controlled
+   term, a role, or a catalog. Distinguish asset dependencies from feasible
+   transitions. Do not assume an asset–vector matrix proves a path exists.
+6. **Remaining scope.** Review impact and response links, catalog versus
+   vocabulary boundaries, and whether to retain the provisional authentication
+   JSON before starting the migration.
+
 ## Problem and scope
 
 A shared phone can matter to a parent, a reporter, or a shopkeeper for
@@ -228,6 +280,14 @@ from `CDC-021` to an impact using `mitigates` must fail: its target must be
 a weakness.
 
 ## Migration and alternatives
+
+Keep direct actor-to-pattern and threat-to-asset links out of the model.
+An actor and a pattern appearing in the same scenario are not evidence of
+attribution. To find assets at risk from a threat, retrieve the scenarios
+that mention the threat and inspect the assets at stake in each. Preserve
+scenario identity: two situations can involve the same asset and threat
+but receive different assessments. When a scenario lists multiple assets
+and threats, do not assume every combination applies.
 
 The pilot should preserve `cdw.json` → `assetIds` in the same direction,
 reverse `controlIds` into `CDC mitigates CDW`, and reverse `scenarioIds`

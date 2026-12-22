@@ -14,6 +14,14 @@ without installing CyberPapayas. This is a plan, not a release schedule.
 ## 2. Define the domain
 
 - [x] Draft the [domain model](proposals/domain-model.md) for discussion.
+- [x] Record the [design checkpoint](proposals/domain-model.md#design-checkpoint-2026-12-21)
+  separating working decisions from unresolved proposals.
+- [ ] Test the open choices against account access, payment fraud, and
+  accidental data loss before fixing cardinalities or writing schemas.
+- [ ] Explain relationships between domain concepts through everyday physical
+  analogies. Pair each analogy with a digital example and note where the
+  comparison breaks down. Start with the attack vector (a window), weakness
+  (a broken latch), and threat (unauthorized entry).
 - [ ] Open the scope discussion, assign a CDIP number, and review the draft
   against the worked examples before adopting the relationship rules.
 
