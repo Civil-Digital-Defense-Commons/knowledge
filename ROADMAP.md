@@ -52,7 +52,47 @@ below explain the role of each catalog; they are not questionnaire wording.
 - [ ] Document language tags, source provenance, translation status, and review
   status. Test with a Spanish source and an English translation.
 
-## 3. Pilot the first three catalogs
+## 3. Test the model through a diagnostic
+
+Build the [eight-step diagnostic](proposals/diagnostic-flow.md) in four
+increments. Use the checklists below as acceptance criteria. Record gaps
+in the model here and review proposed changes through [governance](GOVERNANCE.md).
+
+### MVP 1 · 2D attack surface · Steps 1–4
+
+Start with fictional examples covering five assets and six candidate vectors.
+Test `potentiallyExposedThrough` and whether a controlled list is enough
+before proposing a separate CDAV catalog.
+
+- [ ] Complete steps 1–4 without a matching profile.
+- [ ] Combine suggestions without duplicates and offer the full list at each selection step.
+- [ ] Explain why a pair appeared and let the person change its status.
+- [ ] Remove an asset without leaving stale entries in the matrix.
+- [ ] Offer equivalent list controls on mobile and by keyboard, without relying on color or hover.
+
+Pause here for feedback before building MVP 2.
+
+### MVP 2 · Threats and weaknesses · Steps 5–6
+
+- [ ] Distinguish an applicable route from a confirmed weakness.
+- [ ] Allow unanswered checks without assuming exposure.
+- [ ] Show threats even when no weakness has been documented.
+- [ ] Include accidental events without requiring an actor or attack vector.
+
+### MVP 3 · 3D risk surface · Step 7
+
+- [ ] Keep scenarios sharing a coordinate individually inspectable.
+- [ ] Document the aggregation rule before showing one height for multiple scenarios.
+- [ ] Distinguish unrated scenarios from low scores.
+- [ ] Keep events without a vector visible in the table.
+
+### MVP 4 · Personal protection plan · Step 8
+
+- [ ] Adjust recommendations without changing the original assessment.
+- [ ] If no option fits, explain which constraint matters and let the person revisit it.
+- [ ] Distinguish choosing a measure from confirming its implementation.
+
+## 4. Pilot migration of the three existing catalogs
 
 - [ ] Inventory CyberPapayas assets, weaknesses, and countermeasures. Verify
   provenance and permission for CC0 redistribution before importing material.
@@ -65,7 +105,7 @@ below explain the role of each catalog; they are not questionnaire wording.
 - [ ] Test coverage queries, including countermeasures linked through risk
   scenarios rather than directly through weaknesses.
 
-## 4. Publish and test reuse
+## 5. Publish and test reuse
 
 - [ ] Publish reviewed, versioned JSON-LD and Turtle distributions with
   provenance, license, changelog, citation guidance, and reproducible checks.
