@@ -1,7 +1,7 @@
 # Working in CDDC Knowledge
 
-- Read `README.md`, `CHARTER.md`, `CONTRIBUTING.md`, and `GOVERNANCE.md`
-  before proposing substantive changes. Check `ROADMAP.md` for current scope.
+- Search for the relevant terms or IDs first. Read only the sections needed
+  for the change. Reuse context already available unless the file changed.
 - Use English for canonical technical terms and specifications. Preserve
   original languages, translations, accents, and source references. Respond
   to contributors in their preferred language when possible.
@@ -23,13 +23,46 @@
   changes, run available schema and graph checks and report missing validation.
   This founding repository has no build or test command yet.
 
+## Modular documentation and context
+
+- Give each document one purpose. Split independently maintained topics
+  into focused files. Use a short index for a group of related documents;
+  link each module back to its parent. Avoid empty scaffolding.
+- Start at the closest relevant section. Follow its dependencies recursively
+  only when needed to interpret a term, constraint, or decision. Track visited
+  file and heading pairs to avoid cycles and repeated reads. Stop when the
+  task has enough context. Navigation links do not require traversal.
+- Make references traceable: use descriptive relative links to the canonical
+  file and heading, not line numbers or references to a previous chat.
+  For external evidence, include the source and revision when available.
+- Before moving, renaming, or deleting a file, heading, or ID, find incoming
+  references. Update affected links in the same change and verify targets,
+  including anchors and filename case. Flag unresolved or conflicting sources
+  instead of inventing missing context.
+
+## Markdown and decisions
+
+- Optimize for plain text in Neovim and VS Code. Aim for 80 columns in
+  prose. Preserve URLs, identifiers, and code that cannot wrap safely.
+- Use tables for short comparisons only. If a row exceeds 100 columns or
+  needs sentences, use headings, short lists, or **Label:** value pairs.
+  Use numbered lists for sequences. Avoid decorative padding and HTML breaks.
+- Update one source per topic. Elsewhere, link to the relevant heading:
+  - `README.md`: overview and design principles; `CHARTER.md`: commitments.
+  - `GOVERNANCE.md`: decision process; `CONTRIBUTING.md`: how to contribute.
+  - `ROADMAP.md`: milestones, priorities, acceptance checklists.
+  - `proposals/diagnostic-flow.md`: steps, interactions, outputs.
+  - `proposals/domain-model.md`: concepts, relationships, design decisions.
+- Check decision status before proposing changes. Update the existing entry
+  in place. Preserve formal CDIP history and link superseding decisions.
+  Do not copy decisions into new summaries, checkpoints, or agent rules.
+- In replies, report the change, checks, and open questions briefly. Link
+  to the source instead of repeating it unless asked for a full review.
+
 ## Design principles
 
-- Model what is necessary, not everything that is possible. State the reuse
-  case before adding a catalog or relationship. Apply the
-  [six-way design rule](README.md#design-principles): reusable concepts are
-  entities, characteristics are attributes, and explicit links are relationships.
-  Leave filters, individual assessments, and inferred conclusions to consumers.
+- Apply the [design principles](README.md#design-principles). State the
+  reuse case before adding a catalog or relationship.
 - Treat available time, budget, and technical experience as application filters,
   never as catalogs or CDX records. Distinguish a measure's prerequisites from
   a person's resources. Do not invent costs, durations, or skill ratings.
