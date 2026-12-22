@@ -22,6 +22,9 @@
         "sh:class": {
           "@id": "v:CDAC"
         }
+      },
+      "sh:targetClass": {
+        "@id": "v:CDP"
       }
     },
     {
@@ -41,7 +44,11 @@
         },
         "sh:class": {
           "@id": "v:CDA"
-        }
+        },
+        "sh:minCount": 1
+      },
+      "sh:targetClass": {
+        "@id": "v:CDAC"
       }
     },
     {
@@ -62,6 +69,9 @@
         "sh:class": {
           "@id": "v:CDAV"
         }
+      },
+      "sh:targetClass": {
+        "@id": "v:CDA"
       }
     }
   ]

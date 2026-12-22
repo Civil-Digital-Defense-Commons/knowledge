@@ -1,0 +1,45 @@
+{
+  "@context": "../contexts/mvp1-v0.1.jsonld",
+  "@graph": [
+    {
+      "@id": "id:CDP-001",
+      "@type": "CDP",
+      "label": {
+        "en": "Test CDP 1",
+        "es": "Prueba CDP 1"
+      },
+      "description": {
+        "en": "Fictional validation fixture",
+        "es": "Ejemplo ficticio de validación"
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-001"
+        },
+        {
+          "@id": "id:CDAC-1000"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDP-1000",
+      "@type": "CDP",
+      "label": {
+        "en": "Test CDP 1000",
+        "es": "Prueba CDP 1000"
+      },
+      "description": {
+        "en": "Fictional validation fixture",
+        "es": "Ejemplo ficticio de validación"
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-001"
+        },
+        {
+          "@id": "id:CDAC-1000"
+        }
+      ]
+    }
+  ]
+}

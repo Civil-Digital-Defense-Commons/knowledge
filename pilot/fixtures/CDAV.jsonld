@@ -1,0 +1,29 @@
+{
+  "@context": "../contexts/mvp1-v0.1.jsonld",
+  "@graph": [
+    {
+      "@id": "id:CDAV-001",
+      "@type": "CDAV",
+      "label": {
+        "en": "Test CDAV 1",
+        "es": "Prueba CDAV 1"
+      },
+      "description": {
+        "en": "Fictional validation fixture",
+        "es": "Ejemplo ficticio de validación"
+      }
+    },
+    {
+      "@id": "id:CDAV-1000",
+      "@type": "CDAV",
+      "label": {
+        "en": "Test CDAV 1000",
+        "es": "Prueba CDAV 1000"
+      },
+      "description": {
+        "en": "Fictional validation fixture",
+        "es": "Ejemplo ficticio de validación"
+      }
+    }
+  ]
+}

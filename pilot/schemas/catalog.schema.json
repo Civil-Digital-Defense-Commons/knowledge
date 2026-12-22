@@ -15,158 +15,16 @@
       "items": {
         "oneOf": [
           {
-            "type": "object",
-            "required": [
-              "@id",
-              "@type",
-              "label",
-              "description"
-            ],
-            "properties": {
-              "@id": {
-                "type": "string",
-                "pattern": "^id:CDP-[0-9]{3}$"
-              },
-              "@type": {
-                "const": "CDP"
-              },
-              "label": {
-                "$ref": "#/$defs/languageMap"
-              },
-              "description": {
-                "$ref": "#/$defs/languageMap"
-              },
-              "associatedWithActivity": {
-                "type": "array",
-                "minItems": 1,
-                "uniqueItems": true,
-                "items": {
-                  "type": "object",
-                  "required": [
-                    "@id"
-                  ],
-                  "properties": {
-                    "@id": {
-                      "type": "string",
-                      "pattern": "^id:CDAC-[0-9]{3}$"
-                    }
-                  },
-                  "additionalProperties": false
-                }
-              }
-            },
-            "additionalProperties": false
+            "$ref": "#/$defs/CDP"
           },
           {
-            "type": "object",
-            "required": [
-              "@id",
-              "@type",
-              "label",
-              "description"
-            ],
-            "properties": {
-              "@id": {
-                "type": "string",
-                "pattern": "^id:CDAC-[0-9]{3}$"
-              },
-              "@type": {
-                "const": "CDAC"
-              },
-              "label": {
-                "$ref": "#/$defs/languageMap"
-              },
-              "description": {
-                "$ref": "#/$defs/languageMap"
-              },
-              "involvesAsset": {
-                "type": "array",
-                "minItems": 1,
-                "uniqueItems": true,
-                "items": {
-                  "type": "object",
-                  "required": [
-                    "@id"
-                  ],
-                  "properties": {
-                    "@id": {
-                      "type": "string",
-                      "pattern": "^id:CDA-[0-9]{3}$"
-                    }
-                  },
-                  "additionalProperties": false
-                }
-              }
-            },
-            "additionalProperties": false
+            "$ref": "#/$defs/CDAC"
           },
           {
-            "type": "object",
-            "required": [
-              "@id",
-              "@type",
-              "label",
-              "description"
-            ],
-            "properties": {
-              "@id": {
-                "type": "string",
-                "pattern": "^id:CDA-[0-9]{3}$"
-              },
-              "@type": {
-                "const": "CDA"
-              },
-              "label": {
-                "$ref": "#/$defs/languageMap"
-              },
-              "description": {
-                "$ref": "#/$defs/languageMap"
-              },
-              "potentiallyExposedThrough": {
-                "type": "array",
-                "minItems": 1,
-                "uniqueItems": true,
-                "items": {
-                  "type": "object",
-                  "required": [
-                    "@id"
-                  ],
-                  "properties": {
-                    "@id": {
-                      "type": "string",
-                      "pattern": "^id:CDAV-[0-9]{3}$"
-                    }
-                  },
-                  "additionalProperties": false
-                }
-              }
-            },
-            "additionalProperties": false
+            "$ref": "#/$defs/CDA"
           },
           {
-            "type": "object",
-            "required": [
-              "@id",
-              "@type",
-              "label",
-              "description"
-            ],
-            "properties": {
-              "@id": {
-                "type": "string",
-                "pattern": "^id:CDAV-[0-9]{3}$"
-              },
-              "@type": {
-                "const": "CDAV"
-              },
-              "label": {
-                "$ref": "#/$defs/languageMap"
-              },
-              "description": {
-                "$ref": "#/$defs/languageMap"
-              }
-            },
-            "additionalProperties": false
+            "$ref": "#/$defs/CDAV"
           }
         ]
       }
@@ -180,17 +38,144 @@
         "en",
         "es"
       ],
+      "propertyNames": {
+        "format": "bcp47"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "@id",
+        "@type",
+        "label",
+        "description"
+      ],
       "properties": {
-        "en": {
-          "type": "string",
-          "minLength": 1
+        "label": {
+          "$ref": "#/$defs/languageMap"
         },
-        "es": {
-          "type": "string",
-          "minLength": 1
+        "description": {
+          "$ref": "#/$defs/languageMap"
+        }
+      }
+    },
+    "links": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "@id"
+        ],
+        "properties": {
+          "@id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "CDPId": {
+      "type": "string",
+      "pattern": "^id:CDP-[0-9]{3,}(?![\\s\\S])"
+    },
+    "CDP": {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "@id": {
+          "$ref": "#/$defs/CDPId"
+        },
+        "@type": {
+          "const": "CDP"
+        },
+        "associatedWithActivity": {
+          "$ref": "#/$defs/links",
+          "items": {
+            "properties": {
+              "@id": {
+                "$ref": "#/$defs/CDACId"
+              }
+            }
+          }
         }
       },
-      "additionalProperties": false
+      "unevaluatedProperties": false
+    },
+    "CDACId": {
+      "type": "string",
+      "pattern": "^id:CDAC-[0-9]{3,}(?![\\s\\S])"
+    },
+    "CDAC": {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "@id": {
+          "$ref": "#/$defs/CDACId"
+        },
+        "@type": {
+          "const": "CDAC"
+        },
+        "involvesAsset": {
+          "$ref": "#/$defs/links",
+          "items": {
+            "properties": {
+              "@id": {
+                "$ref": "#/$defs/CDAId"
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "involvesAsset"
+      ],
+      "unevaluatedProperties": false
+    },
+    "CDAId": {
+      "type": "string",
+      "pattern": "^id:CDA-[0-9]{3,}(?![\\s\\S])"
+    },
+    "CDA": {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "@id": {
+          "$ref": "#/$defs/CDAId"
+        },
+        "@type": {
+          "const": "CDA"
+        },
+        "potentiallyExposedThrough": {
+          "$ref": "#/$defs/links",
+          "items": {
+            "properties": {
+              "@id": {
+                "$ref": "#/$defs/CDAVId"
+              }
+            }
+          }
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "CDAVId": {
+      "type": "string",
+      "pattern": "^id:CDAV-[0-9]{3,}(?![\\s\\S])"
+    },
+    "CDAV": {
+      "$ref": "#/$defs/record",
+      "properties": {
+        "@id": {
+          "$ref": "#/$defs/CDAVId"
+        },
+        "@type": {
+          "const": "CDAV"
+        }
+      },
+      "unevaluatedProperties": false
     }
   }
 }

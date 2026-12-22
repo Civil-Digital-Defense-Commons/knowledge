@@ -62,7 +62,7 @@ is an external use case, not an implementation task here.
   pair. Reject examples that require parsing IDs or introducing other
   domain types. Review terms, context, identifiers and validation with a
   human before implementing the contract.
-- [ ] Validate a minimal graph offline using the local context. Confirm JSON
+- [x] Validate a minimal graph offline using the local context. Confirm JSON
   Schema checks structure, SHACL checks graph constraints, and invalid inputs
   fail as expected. Record commands and results.
 - [ ] Test fictional profiles, activities, five assets and six candidate routes.

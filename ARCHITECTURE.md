@@ -69,15 +69,15 @@ Use fictional records only. Reserve the provisional namespace
 `https://example.invalid/mvp1/id/` for identifiers such as `CDP-001`,
 `CDAC-001`, `CDA-001` and `CDAV-001`. Vocabulary terms use
 `https://example.invalid/mvp1/terms/`. Keep original CyberPapayas
-catalogs unchanged.
+catalogs unchanged. The numeric suffix has at least three ASCII digits.
 
 Keep the JSON-LD catalogs, versioned local context, RDF vocabulary,
 JSON Schema and SHACL shapes in separate files. Define labels and
 descriptions with JSON-LD language maps (`@container: @language`) and
-provide English and Spanish entries.
+provide English and Spanish entries. Additional BCP 47 languages are allowed.
 
 All three relationships in [MVP 1 scope](#mvp-1-scope) support many-to-many
-links. Check identifier uniqueness across catalogs before expansion.
+links. Each activity involves at least one asset. Check identifier uniqueness across catalogs before expansion.
 Resolve every reference against the combined records and verify its target
 type. Exercise multiple targets per source and shared targets across
 sources without duplicating records.

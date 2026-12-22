@@ -1,0 +1,45 @@
+{
+  "@context": "../contexts/mvp1-v0.1.jsonld",
+  "@graph": [
+    {
+      "@id": "id:CDA-001",
+      "@type": "CDA",
+      "label": {
+        "en": "Test CDA 1",
+        "es": "Prueba CDA 1"
+      },
+      "description": {
+        "en": "Fictional validation fixture",
+        "es": "Ejemplo ficticio de validación"
+      },
+      "potentiallyExposedThrough": [
+        {
+          "@id": "id:CDAV-001"
+        },
+        {
+          "@id": "id:CDAV-1000"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDA-1000",
+      "@type": "CDA",
+      "label": {
+        "en": "Test CDA 1000",
+        "es": "Prueba CDA 1000"
+      },
+      "description": {
+        "en": "Fictional validation fixture",
+        "es": "Ejemplo ficticio de validación"
+      },
+      "potentiallyExposedThrough": [
+        {
+          "@id": "id:CDAV-001"
+        },
+        {
+          "@id": "id:CDAV-1000"
+        }
+      ]
+    }
+  ]
+}
