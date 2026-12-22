@@ -1,5 +1,17 @@
 # Working in CDDC Knowledge
 
+## Scope before execution
+
+- Read [ARCHITECTURE.md](ARCHITECTURE.md) before pilot or catalog work.
+  Respect its review gates even when a task is ready. A request to resume
+  is not approval of a pending decision.
+- Work in this repository only. No consumer UI, prototypes, local web
+  servers, or deployment here. Use JSON-LD for data and Markdown only in
+  `proposals/`. Ask before changing the contract or crossing repositories.
+- Stop at a review gate, state the open question, and wait. Do not mark
+  the task complete to unlock dependent work. Before completion record
+  deliverables, checks run, results and any required approval in Beans.
+
 - Search for the relevant terms or IDs first. Read only the sections needed
   for the change. Reuse context already available unless the file changed.
 - Use English for canonical technical terms and specifications. Preserve
@@ -67,7 +79,7 @@
   - `README.md`: overview and design principles; `CHARTER.md`: commitments.
   - `GOVERNANCE.md`: decision process; `CONTRIBUTING.md`: how to contribute.
   - `ROADMAP.md`: milestones, priorities, acceptance checklists.
-  - `proposals/diagnostic-flow.md`: steps, interactions, outputs.
+  - `ARCHITECTURE.md`: repository boundaries, data contract, review gates.
   - `proposals/domain-model.md`: concepts, relationships, design decisions.
 - Check decision status before proposing changes. Update the existing entry
   in place. Preserve formal CDIP history and link superseding decisions.

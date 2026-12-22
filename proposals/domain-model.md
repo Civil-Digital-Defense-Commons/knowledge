@@ -56,8 +56,8 @@ explicitly confirmed in the relationship review.
    term, a role, or a catalog. Distinguish asset dependencies from feasible
    transitions. Do not assume an asset–vector matrix proves a path exists.
 6. **Remaining scope.** Review impact and response links, catalog versus
-   vocabulary boundaries, and whether to retain the provisional authentication
-   JSON before starting the migration.
+   vocabulary boundaries, and the proposed authentication mappings before
+   starting the migration.
 
 ## Problem and scope
 
@@ -115,7 +115,7 @@ is already available. Missing cost information does not mean zero cost.
 
 ## Choosing a countermeasure
 
-The [three draft records](authentication-options.json) illustrate alternatives
+The [three draft examples](authentication-options.md) illustrate alternatives
 for `CDW-018` (single-factor access). The source link from `CDC-004` to
 `CDW-018` remains intact. The new keys are local to this example, not
 permanent catalog IDs. The first two refine the source recommendation; the

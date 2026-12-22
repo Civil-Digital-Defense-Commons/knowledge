@@ -52,45 +52,21 @@ below explain the role of each catalog; they are not questionnaire wording.
 - [ ] Document language tags, source provenance, translation status, and review
   status. Test with a Spanish source and an English translation.
 
-## 3. Test the model through a diagnostic
+## 3. Validate the data contract
 
-Build the [eight-step diagnostic](proposals/diagnostic-flow.md) in four
-increments. Use the checklists below as acceptance criteria. Record gaps
-in the model here and review proposed changes through [governance](GOVERNANCE.md).
+Follow the [architecture](ARCHITECTURE.md). The [consumer plan](https://github.com/CyberPapayas/cyberpapayas.github.io/blob/main/ROADMAP.md#diagnostic-development-plan)
+is an external use case, not an implementation task here.
 
-### MVP 1 · 2D attack surface · Steps 1–4
-
-Start with fictional examples covering five assets and six candidate vectors.
-Test `potentiallyExposedThrough` and whether a controlled list is enough
-before proposing a separate CDAV catalog.
-
-- [ ] Complete steps 1–4 without a matching profile.
-- [ ] Combine suggestions without duplicates and offer the full list at each selection step.
-- [ ] Explain why a pair appeared and let the person change its status.
-- [ ] Remove an asset without leaving stale entries in the matrix.
-- [ ] Offer equivalent list controls on mobile and by keyboard, without relying on color or hover.
-
-Pause here for feedback before building MVP 2.
-
-### MVP 2 · Threats and weaknesses · Steps 5–6
-
-- [ ] Distinguish an applicable route from a confirmed weakness.
-- [ ] Allow unanswered checks without assuming exposure.
-- [ ] Show threats even when no weakness has been documented.
-- [ ] Include accidental events without requiring an actor or attack vector.
-
-### MVP 3 · 3D risk surface · Step 7
-
-- [ ] Keep scenarios sharing a coordinate individually inspectable.
-- [ ] Document the aggregation rule before showing one height for multiple scenarios.
-- [ ] Distinguish unrated scenarios from low scores.
-- [ ] Keep events without a vector visible in the table.
-
-### MVP 4 · Personal protection plan · Step 8
-
-- [ ] Adjust recommendations without changing the original assessment.
-- [ ] If no option fits, explain which constraint matters and let the person revisit it.
-- [ ] Distinguish choosing a measure from confirming its implementation.
+- [ ] Review the JSON-LD context, RDF terms, identifier policy and validation
+  approach with a human before implementing the pilot contract.
+- [ ] Validate a minimal graph offline using the local context. Confirm JSON
+  Schema checks structure, SHACL checks graph constraints, and invalid inputs
+  fail as expected. Record commands and results.
+- [ ] Test fictional profiles, activities, five assets and six candidate routes.
+  Compare the expanded RDF links with the intended source and target IDs.
+  Verify that an unmapped pair stays unknown. Review whether a controlled
+  list suffices before proposing CDAV as a catalog.
+- [ ] Identify the validated artifact and request review before distribution.
 
 ## 4. Pilot migration of the three existing catalogs
 
@@ -98,10 +74,8 @@ Pause here for feedback before building MVP 2.
   provenance and permission for CC0 redistribution before importing material.
 - [ ] Preserve existing CDA, CDW, and CDC identifiers. Document mappings for
   legacy keys and references that point outside the pilot.
-- [ ] Define a JSON-LD context and RDF vocabulary. Compare a small linked
-  example with its original meaning before migrating the full catalogs.
-- [ ] Check document structure with JSON Schema and graph constraints with
-  SHACL. Detect duplicate identifiers, missing targets, and wrong target types.
+- [ ] Apply the reviewed pilot contract to the migration and compare source
+  relationships with the expanded graph.
 - [ ] Test coverage queries, including countermeasures linked through risk
   scenarios rather than directly through weaknesses.
 

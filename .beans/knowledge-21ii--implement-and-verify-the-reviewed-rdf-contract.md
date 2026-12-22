@@ -1,0 +1,18 @@
+---
+# knowledge-21ii
+title: Implement and verify the reviewed RDF contract
+status: todo
+type: task
+tags:
+    - mvp1
+created_at: 2026-12-22T04:22:53Z
+updated_at: 2026-12-22T04:22:53Z
+blocked_by:
+    - knowledge-9o3k
+---
+
+Scope: knowledge only.
+Follow [architecture](../ARCHITECTURE.md).
+Implement only the approved local context, vocabulary, JSON Schema and SHACL rules.
+Check JSON-LD expansion and demonstrate valid and invalid examples with reproducible commands.
+Ask before adding tooling or resolving any unapproved choice.

@@ -53,8 +53,8 @@ See the [authentication example](proposals/domain-model.md#choosing-a-countermea
   into the public record.
 - [Explore the proposed domain model](proposals/domain-model.md), including
   a relationship diagram and examples of deliberate and accidental harm.
-- [Walk through the diagnostic](proposals/diagnostic-flow.md) to see how
-  CyberPapayas could use the catalogs in eight steps.
+- [Read the architecture](ARCHITECTURE.md) for the data contract and
+  boundaries between the knowledge base and its consumers.
 - [Follow the roadmap](ROADMAP.md) for the proposed catalogs and milestones.
 - [Read the repository instructions](AGENTS.md) if you use a coding agent.
 
