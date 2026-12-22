@@ -16,6 +16,35 @@ vocabulary, an approved standard, or a published package.
   Knowledge must work without an adjacent website checkout. Keep personal
   answers, application state and UI selection logic in the consumer.
 
+## MVP 1 scope
+
+The pilot answers one question: **which potential interaction routes are
+documented for the assets associated with a profile's activities?** This
+section governs the pilot even where the wider domain draft discusses
+other possibilities.
+
+Use exactly four domain types and three directed relationships:
+
+```text
+CDP  --associatedWithActivity------> CDAC
+CDAC --involvesAsset---------------> CDA
+CDA  --potentiallyExposedThrough---> CDAV
+```
+
+Each attack vector (CDAV) is a reusable concept with its own provisional
+`@id` and explicit `@type`. Link to it by ID. A route such as physical
+access can apply to several assets. A linked pair means possible relevance,
+not confirmed exposure. A missing pair means unknown.
+
+Do not encode a vector in a scenario ID or substitute a threat for a vector.
+Scenarios (CDRS), threats (CDT), weaknesses (CDW), other domain types,
+personal assessments, scores and attack paths are outside this pilot.
+Metadata such as labels and provenance is still allowed.
+
+The direct asset–vector link is a pilot hypothesis. Whether CDAV eventually
+becomes a standalone catalog or a controlled vocabulary remains open;
+neither option changes the need for identifiable vector nodes here.
+
 ## Data contract
 
 1. Edit catalog records and pilot fixtures in **JSON-LD 1.1** (`.jsonld`).

@@ -1,5 +1,8 @@
 # How the Civil Digital catalogs fit together
 
+For MVP 1 use the [bounded pilot graph](../ARCHITECTURE.md#mvp-1-scope).
+The questions below concern the wider model, not prerequisites for the pilot.
+
 **CDIP working draft · 2026-12-18 · Not adopted**
 
 Number and discussion link: pending a scope issue and maintainer assignment.

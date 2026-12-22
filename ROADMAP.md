@@ -54,15 +54,19 @@ below explain the role of each catalog; they are not questionnaire wording.
 
 ## 3. Validate the data contract
 
-Follow the [architecture](ARCHITECTURE.md). The [consumer plan](https://github.com/CyberPapayas/cyberpapayas.github.io/blob/main/ROADMAP.md#diagnostic-development-plan)
+Follow the [MVP 1 scope](ARCHITECTURE.md#mvp-1-scope). The [consumer plan](https://github.com/CyberPapayas/cyberpapayas.github.io/blob/main/ROADMAP.md#diagnostic-development-plan)
 is an external use case, not an implementation task here.
 
-- [ ] Review the JSON-LD context, RDF terms, identifier policy and validation
-  approach with a human before implementing the pilot contract.
+- [ ] Show one complete profile-to-vector chain in a single inline JSON-LD
+  graph. Trace all three links by ID and show the resulting asset–vector
+  pair. Reject examples that require parsing IDs or introducing other
+  domain types. Review terms, context, identifiers and validation with a
+  human before implementing the contract.
 - [ ] Validate a minimal graph offline using the local context. Confirm JSON
   Schema checks structure, SHACL checks graph constraints, and invalid inputs
   fail as expected. Record commands and results.
 - [ ] Test fictional profiles, activities, five assets and six candidate routes.
+  Verify two assets can reference one vector without duplicating it.
   Compare the expanded RDF links with the intended source and target IDs.
   Verify that an unmapped pair stays unknown. Review whether a controlled
   list suffices before proposing CDAV as a catalog.
