@@ -1,0 +1,62 @@
+name: Publish experimental knowledge pilot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - run: python -m pip install -r pilot/requirements.txt
+      - run: python pilot/validate.py
+      - name: Prepare public files
+        shell: bash
+        run: |
+          mkdir -p _site/pilot/{catalogs,contexts,vocabulary,schemas,shapes}
+          cp pilot/catalogs/{CDP,CDAC,CDA,CDAV}.jsonld _site/pilot/catalogs/
+          cp pilot/contexts/mvp1-v0.1.jsonld _site/pilot/contexts/
+          cp pilot/vocabulary/mvp1.jsonld _site/pilot/vocabulary/
+          cp pilot/schemas/catalog.schema.json _site/pilot/schemas/
+          cp pilot/shapes/mvp1.jsonld _site/pilot/shapes/
+          {
+            echo '<!doctype html><html lang="en"><meta charset="utf-8">'
+            echo '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            echo '<title>CDDC Knowledge</title><h1>CDDC Knowledge</h1>'
+            echo '<p>Experimental MVP 1 data. Drafts subject to review and change.</p>'
+            echo "<p><a href=\"$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/tree/$GITHUB_SHA/pilot/catalogs\">Source and provenance</a></p><ul>"
+            for file in _site/pilot/*/*; do
+              echo "<li><a href=\"${file#_site/}\">${file#_site/}</a></li>"
+            done
+            echo '</ul></html>'
+          } > _site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@v5
