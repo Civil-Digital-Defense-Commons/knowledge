@@ -1,0 +1,366 @@
+{
+  "@context": "../contexts/mvp1-v0.1.jsonld",
+  "@graph": [
+    {
+      "@id": "id:CDAC-001",
+      "@type": "CDAC",
+      "label": {
+        "es": "Recibir mensajes y recuperar cuentas",
+        "en": "Receive messages and recover accounts"
+      },
+      "description": {
+        "es": "Consultar comunicaciones y recuperar el acceso a servicios vinculados.",
+        "en": "Read communications and restore access to linked services."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-007"
+        },
+        {
+          "@id": "id:CDA-008"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-002",
+      "@type": "CDAC",
+      "label": {
+        "es": "Hacer pagos o recibir donaciones",
+        "en": "Make payments or receive donations"
+      },
+      "description": {
+        "es": "Enviar fondos o recibir aportes por medios digitales.",
+        "en": "Send funds or receive contributions digitally."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-009"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-003",
+      "@type": "CDAC",
+      "label": {
+        "es": "Recibir testimonios o denuncias",
+        "en": "Receive testimony or reports"
+      },
+      "description": {
+        "es": "Recoger relatos, denuncias y documentos de otras personas.",
+        "en": "Collect accounts, reports and documents from other people."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-010"
+        },
+        {
+          "@id": "id:CDA-011"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-004",
+      "@type": "CDAC",
+      "label": {
+        "es": "Grabar o fotografiar",
+        "en": "Record or take photos"
+      },
+      "description": {
+        "es": "Crear fotografías, videos o grabaciones de audio.",
+        "en": "Create photos, videos or audio recordings."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-012"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-005",
+      "@type": "CDAC",
+      "label": {
+        "es": "Organizar encuentros o desplazamientos",
+        "en": "Organize meetings or travel"
+      },
+      "description": {
+        "es": "Coordinar lugares de encuentro, horarios y recorridos.",
+        "en": "Coordinate meeting locations, schedules and routes."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-013"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-006",
+      "@type": "CDAC",
+      "label": {
+        "es": "Compartir documentos",
+        "en": "Share documents"
+      },
+      "description": {
+        "es": "Dar a otras personas acceso a archivos de trabajo.",
+        "en": "Give others access to working documents."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-011"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-007",
+      "@type": "CDAC",
+      "label": {
+        "es": "Publicar en redes",
+        "en": "Post on social media"
+      },
+      "description": {
+        "es": "Difundir contenido a través de perfiles o páginas sociales.",
+        "en": "Share content through social profiles or pages."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-014"
+        },
+        {
+          "@id": "id:CDA-007"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-008",
+      "@type": "CDAC",
+      "label": {
+        "es": "Gestionar claves de un equipo",
+        "en": "Manage team credentials"
+      },
+      "description": {
+        "es": "Organizar el acceso del equipo a cuentas y servicios.",
+        "en": "Manage team access to accounts and services."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-001"
+        },
+        {
+          "@id": "id:CDA-007"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-009",
+      "@type": "CDAC",
+      "label": {
+        "es": "Recibir códigos o llamadas en mi línea móvil",
+        "en": "Receive codes or calls on my mobile line"
+      },
+      "description": {
+        "es": "Usar un número móvil para recibir llamadas y códigos de verificación.",
+        "en": "Use a mobile number to receive calls and verification codes."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-002"
+        },
+        {
+          "@id": "id:CDA-008"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-010",
+      "@type": "CDAC",
+      "label": {
+        "es": "Conversar sobre asuntos sensibles por chat o llamadas",
+        "en": "Discuss sensitive topics by chat or phone"
+      },
+      "description": {
+        "es": "Intercambiar información privada por texto o voz.",
+        "en": "Exchange private information by text or voice."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-003"
+        },
+        {
+          "@id": "id:CDA-002"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-011",
+      "@type": "CDAC",
+      "label": {
+        "es": "Guardar archivos o copias en la nube",
+        "en": "Store files or backups in the cloud"
+      },
+      "description": {
+        "es": "Conservar documentos o copias en un servicio de almacenamiento remoto.",
+        "en": "Keep documents or copies in a remote storage service."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-004"
+        },
+        {
+          "@id": "id:CDA-011"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-012",
+      "@type": "CDAC",
+      "label": {
+        "es": "Usar redes públicas o conectarme al trabajo a distancia",
+        "en": "Use public networks or connect to work remotely"
+      },
+      "description": {
+        "es": "Acceder a servicios desde una red pública o fuera del lugar de trabajo.",
+        "en": "Access services on a public network or away from the workplace."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-005"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-013",
+      "@type": "CDAC",
+      "label": {
+        "es": "Instalar aplicaciones o programas",
+        "en": "Install apps or programs"
+      },
+      "description": {
+        "es": "Obtener y configurar software en un dispositivo.",
+        "en": "Obtain and set up software on a device."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-006"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-014",
+      "@type": "CDAC",
+      "label": {
+        "es": "Desarrollar proyectos en equipos y cuentas que administro",
+        "en": "Develop projects on devices and accounts I manage"
+      },
+      "description": {
+        "es": "Crear software en un entorno que administro directamente.",
+        "en": "Build software in an environment I manage directly."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-006"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-015",
+      "@type": "CDAC",
+      "label": {
+        "es": "Compartir una demo por enlace desde mi equipo",
+        "en": "Share a demo link from my computer"
+      },
+      "description": {
+        "es": "Ofrecer acceso a una vista previa de un proyecto alojado en mi equipo.",
+        "en": "Provide access to a project preview hosted on my computer."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-015"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-016",
+      "@type": "CDAC",
+      "label": {
+        "es": "Acceder a mi entorno de programación mediante un túnel",
+        "en": "Access my development environment through a tunnel"
+      },
+      "description": {
+        "es": "Abrir una sesión remota en el entorno donde trabajo con código.",
+        "en": "Open a remote session in the environment where I work on code."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-016"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-017",
+      "@type": "CDAC",
+      "label": {
+        "es": "Usar claves SSH para acceder a repositorios",
+        "en": "Use SSH keys to access repositories"
+      },
+      "description": {
+        "es": "Autenticar el acceso a repositorios de código mediante claves SSH.",
+        "en": "Authenticate access to code repositories using SSH keys."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-017"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-018",
+      "@type": "CDAC",
+      "label": {
+        "es": "Ofrecer conexión a clientes en el local",
+        "en": "Offer customers internet access on the premises"
+      },
+      "description": {
+        "es": "Facilitar una conexión a visitantes del negocio.",
+        "en": "Provide connectivity to visitors at the business."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-018"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-019",
+      "@type": "CDAC",
+      "label": {
+        "es": "Registrar ventas en una caja o aplicación",
+        "en": "Record sales on a register or in an app"
+      },
+      "description": {
+        "es": "Registrar transacciones en el sistema de ventas del negocio.",
+        "en": "Enter transactions in the business sales system."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-019"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDAC-020",
+      "@type": "CDAC",
+      "label": {
+        "es": "Recibir pedidos con teléfonos o direcciones de entrega",
+        "en": "Receive orders with phone numbers or delivery addresses"
+      },
+      "description": {
+        "es": "Recoger datos de contacto y ubicación para gestionar entregas.",
+        "en": "Collect contact and location details to arrange deliveries."
+      },
+      "involvesAsset": [
+        {
+          "@id": "id:CDA-020"
+        }
+      ]
+    }
+  ]
+}

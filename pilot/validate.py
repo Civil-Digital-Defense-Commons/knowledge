@@ -22,6 +22,46 @@ TYPES = ("CDP", "CDAC", "CDA", "CDAV")
 LINKS = ("associatedWithActivity", "involvesAsset", "potentiallyExposedThrough")
 
 
+class MigrationTests(unittest.TestCase):
+    def test_archived_catalogs(self):
+        source = ROOT.parent / "archive/cyberpapayas/src/data"
+        diagnostic = read_json(source / "diagnostico.json")
+        assets = read_json(source / "cda.json")["assets"]
+        documents = []
+        for kind in ("CDP", "CDAC", "CDA"):
+            path = ROOT / "catalogs" / f"{kind}.jsonld"
+            doc = read_json(path)
+            self.assertTrue(all(n["@type"] == kind for n in doc["@graph"]))
+            documents.append((path, doc))
+        graph = expand(documents)
+        check_graph(graph)
+
+        def expected(kind, labels):
+            # Initial provisional IDs follow the immutable snapshot's order.
+            return {label: ID[f"{kind}-{i:03}"] for i, label in enumerate(labels, 1)}
+
+        profiles = expected("CDP", diagnostic["perfiles"])
+        activities = expected("CDAC", diagnostic["actividades"])
+        by_key = {a["key"]: ID[a["id"]] for a in assets}
+        for kind, labels in (("CDP", profiles), ("CDAC", activities),
+                             ("CDA", {a["title"]: by_key[a["key"]] for a in assets})):
+            self.assertEqual(set(graph.subjects(RDF.type, V[kind])), set(labels.values()))
+            for text, iri in labels.items():
+                self.assertIn((iri, RDFS.label, Literal(text, lang="es")), graph)
+        for asset in assets:
+            self.assertIn((by_key[asset["key"]], RDFS.comment,
+                           Literal(asset["description"], lang="es")), graph)
+        self.assertEqual(set(graph.subject_objects(V.associatedWithActivity)), {
+            (profiles[name], activities[activity])
+            for name, profile in diagnostic["perfiles"].items()
+            for activity in profile["actividades"]
+        })
+        self.assertEqual(set(graph.subject_objects(V.involvesAsset)), {
+            (activities[name], by_key[key])
+            for name, keys in diagnostic["actividades"].items() for key in keys
+        })
+
+
 class ContractTests(unittest.TestCase):
     def setUp(self):
         self.documents = []

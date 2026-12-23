@@ -1,0 +1,189 @@
+{
+  "@context": "../contexts/mvp1-v0.1.jsonld",
+  "@graph": [
+    {
+      "@id": "id:CDP-001",
+      "@type": "CDP",
+      "label": {
+        "es": "Activista",
+        "en": "Activist"
+      },
+      "description": {
+        "es": "Organiza o apoya acciones en favor de una causa.",
+        "en": "Organizes or supports action for a cause."
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-005"
+        },
+        {
+          "@id": "id:CDAC-010"
+        },
+        {
+          "@id": "id:CDAC-007"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDP-002",
+      "@type": "CDP",
+      "label": {
+        "es": "Periodista",
+        "en": "Journalist"
+      },
+      "description": {
+        "es": "Recopila, verifica y comunica información de interés público.",
+        "en": "Gathers, verifies and reports information of public interest."
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-003"
+        },
+        {
+          "@id": "id:CDAC-004"
+        },
+        {
+          "@id": "id:CDAC-010"
+        },
+        {
+          "@id": "id:CDAC-001"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDP-003",
+      "@type": "CDP",
+      "label": {
+        "es": "ONG",
+        "en": "NGO"
+      },
+      "description": {
+        "es": "Organización no gubernamental que coordina proyectos y personas.",
+        "en": "A non-governmental organization that coordinates projects and people."
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-006"
+        },
+        {
+          "@id": "id:CDAC-008"
+        },
+        {
+          "@id": "id:CDAC-002"
+        },
+        {
+          "@id": "id:CDAC-011"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDP-004",
+      "@type": "CDP",
+      "label": {
+        "es": "Colectivo",
+        "en": "Collective"
+      },
+      "description": {
+        "es": "Grupo que comparte tareas y recursos para un objetivo común.",
+        "en": "A group that shares work and resources toward a common goal."
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-007"
+        },
+        {
+          "@id": "id:CDAC-005"
+        },
+        {
+          "@id": "id:CDAC-006"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDP-005",
+      "@type": "CDP",
+      "label": {
+        "es": "Político",
+        "en": "Politician"
+      },
+      "description": {
+        "es": "Participa en la vida política y se comunica con la ciudadanía.",
+        "en": "Participates in politics and communicates with the public."
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-007"
+        },
+        {
+          "@id": "id:CDAC-005"
+        },
+        {
+          "@id": "id:CDAC-001"
+        },
+        {
+          "@id": "id:CDAC-010"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDP-006",
+      "@type": "CDP",
+      "label": {
+        "es": "Persona del común",
+        "en": "Everyday user"
+      },
+      "description": {
+        "es": "Usa servicios digitales para sus actividades cotidianas.",
+        "en": "Uses digital services for everyday tasks."
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-001"
+        },
+        {
+          "@id": "id:CDAC-002"
+        },
+        {
+          "@id": "id:CDAC-009"
+        },
+        {
+          "@id": "id:CDAC-013"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDP-007",
+      "@type": "CDP",
+      "label": {
+        "es": "Programador/a independiente",
+        "en": "Independent software developer"
+      },
+      "description": {
+        "es": "Desarrolla software por cuenta propia para proyectos o clientes.",
+        "en": "Develops software independently for projects or clients."
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-014"
+        }
+      ]
+    },
+    {
+      "@id": "id:CDP-008",
+      "@type": "CDP",
+      "label": {
+        "es": "Dueño/a de tienda de barrio o café",
+        "en": "Neighborhood shop or café owner"
+      },
+      "description": {
+        "es": "Gestiona las ventas y la atención al público en un comercio local.",
+        "en": "Manages sales and customer service at a local business."
+      },
+      "associatedWithActivity": [
+        {
+          "@id": "id:CDAC-019"
+        }
+      ]
+    }
+  ]
+}

@@ -1,19 +1,15 @@
 ---
 # knowledge-d2fh
-title: Prepare fictional profile and asset examples
-status: todo
+title: Migrate CyberPapayas profiles, activities and assets
+status: completed
 type: task
 priority: normal
 tags:
     - mvp1
 created_at: 2026-12-22T04:05:16Z
-updated_at: 2026-12-22T04:23:01Z
+updated_at: 2026-12-23T06:36:46Z
 blocked_by:
     - knowledge-21ii
 ---
 
-Scope: knowledge only.
-Follow [architecture](../ARCHITECTURE.md).
-Produce fictional CDP, CDAC and five CDA examples in JSON-LD.
-Include one asset shared by two activities.
-Verify referenced IDs and classes, deduplication and traversal starting at an activity without a profile.
+Owner requested migration from the local MVP 0 snapshot. See [drafts](../pilot/catalogs/README.md). Offline pilot/validate.py passed 17 tests, including RDF comparison of all 48 nodes and 51 links with source. Six activities have no profile suggestion. Human review and redistribution remain pending.

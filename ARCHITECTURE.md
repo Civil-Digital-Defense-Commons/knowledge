@@ -65,7 +65,10 @@ neither option changes the need for identifiable vector nodes here.
 
 ### Reviewed MVP 1 conventions
 
-Use fictional records only. Reserve the provisional namespace
+Use the [archived source](archive/cyberpapayas/README.md) for the local
+CDP, CDAC and CDA drafts. Keep fictional data in `pilot/fixtures/` for
+tests only. Never merge fixtures and catalogs: their IDs overlap.
+Use the provisional namespace
 `https://example.invalid/mvp1/id/` for identifiers such as `CDP-001`,
 `CDAC-001`, `CDA-001` and `CDAV-001`. Vocabulary terms use
 `https://example.invalid/mvp1/terms/`. Keep original CyberPapayas

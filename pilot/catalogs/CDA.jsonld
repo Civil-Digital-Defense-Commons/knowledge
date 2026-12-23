@@ -1,0 +1,245 @@
+{
+  "@context": "../contexts/mvp1-v0.1.jsonld",
+  "@graph": [
+    {
+      "@id": "id:CDA-001",
+      "@type": "CDA",
+      "label": {
+        "es": "Claves del equipo y baúl corporativo",
+        "en": "Team credentials and shared password vault"
+      },
+      "description": {
+        "es": "Las credenciales compartidas y los permisos de cada integrante para consultar o usar las cuentas del equipo.",
+        "en": "Shared credentials and each member’s permissions to view or use team accounts."
+      }
+    },
+    {
+      "@id": "id:CDA-002",
+      "@type": "CDA",
+      "label": {
+        "es": "Línea móvil, SIM y llamadas",
+        "en": "Mobile line, SIM and calls"
+      },
+      "description": {
+        "es": "El control de tu número de teléfono y la recepción de llamadas, mensajes y códigos de verificación.",
+        "en": "Control of your phone number and receipt of calls, messages and verification codes."
+      }
+    },
+    {
+      "@id": "id:CDA-003",
+      "@type": "CDA",
+      "label": {
+        "es": "Mensajería y llamadas privadas",
+        "en": "Private messaging and calls"
+      },
+      "description": {
+        "es": "El contenido de tus conversaciones y los datos que revelan con quién hablas y cuándo.",
+        "en": "What you say and the data revealing who you communicate with and when."
+      }
+    },
+    {
+      "@id": "id:CDA-004",
+      "@type": "CDA",
+      "label": {
+        "es": "Datos y copias en la nube",
+        "en": "Cloud data and backups"
+      },
+      "description": {
+        "es": "Los archivos y respaldos que conserva un proveedor, incluidos los datos que guarda en otras ubicaciones.",
+        "en": "Files and backups held by a provider, including data stored in other locations."
+      }
+    },
+    {
+      "@id": "id:CDA-005",
+      "@type": "CDA",
+      "label": {
+        "es": "Conexiones de red y VPN",
+        "en": "Network connections and VPNs"
+      },
+      "description": {
+        "es": "Los datos que viajan por la red y los registros que permiten relacionar tu actividad en línea contigo o con tu organización.",
+        "en": "Data traveling over the network and records that can link online activity to you or your organization."
+      }
+    },
+    {
+      "@id": "id:CDA-006",
+      "@type": "CDA",
+      "label": {
+        "es": "Aplicaciones y programas instalados",
+        "en": "Installed apps and programs"
+      },
+      "description": {
+        "es": "Las aplicaciones que usas, sus instaladores y actualizaciones. Importa que provengan de quien dice distribuirlas y que nadie las haya alterado.",
+        "en": "The apps you use, their installers and updates, including their authenticity and integrity."
+      }
+    },
+    {
+      "@id": "id:CDA-007",
+      "@type": "CDA",
+      "label": {
+        "es": "Correo y cuentas vinculadas",
+        "en": "Email and linked accounts"
+      },
+      "description": {
+        "es": "El acceso a tu buzón, tus contactos y los enlaces que permiten recuperar otras cuentas.",
+        "en": "Access to your inbox, contacts and links for recovering other accounts."
+      }
+    },
+    {
+      "@id": "id:CDA-008",
+      "@type": "CDA",
+      "label": {
+        "es": "Celular y conversaciones",
+        "en": "Mobile phone and conversations"
+      },
+      "description": {
+        "es": "El acceso al celular y a lo que queda a la vista en la pantalla, las notificaciones y las aplicaciones abiertas.",
+        "en": "Access to your phone and information visible on screen, in notifications and in open apps."
+      }
+    },
+    {
+      "@id": "id:CDA-009",
+      "@type": "CDA",
+      "label": {
+        "es": "Dinero y pagos",
+        "en": "Money and payments"
+      },
+      "description": {
+        "es": "Los fondos que administras y las instrucciones de pago, en especial el monto y la cuenta de destino.",
+        "en": "Funds you manage and payment instructions, especially the amount and destination account."
+      }
+    },
+    {
+      "@id": "id:CDA-010",
+      "@type": "CDA",
+      "label": {
+        "es": "Identidad de fuentes y personas entrevistadas",
+        "en": "Identities of sources and interviewees"
+      },
+      "description": {
+        "es": "Los datos que permiten vincular un testimonio con una persona y los medios para seguir en contacto con ella.",
+        "en": "Information linking testimony to a person and the means to stay in touch with them."
+      }
+    },
+    {
+      "@id": "id:CDA-011",
+      "@type": "CDA",
+      "label": {
+        "es": "Documentos compartidos",
+        "en": "Shared documents"
+      },
+      "description": {
+        "es": "El contenido de los documentos que compartes y el control sobre quién puede leerlos, modificarlos o distribuirlos.",
+        "en": "The content of shared documents and control over who can read, edit or distribute them."
+      }
+    },
+    {
+      "@id": "id:CDA-012",
+      "@type": "CDA",
+      "label": {
+        "es": "Fotos y grabaciones originales",
+        "en": "Original photos and recordings"
+      },
+      "description": {
+        "es": "Los originales de fotos, audios y videos y la posibilidad de recuperarlos si pierdes el equipo donde los guardas.",
+        "en": "Original photos, audio and video and the ability to recover them if you lose the device storing them."
+      }
+    },
+    {
+      "@id": "id:CDA-013",
+      "@type": "CDA",
+      "label": {
+        "es": "Ubicación y recorridos",
+        "en": "Location and routes"
+      },
+      "description": {
+        "es": "Los lugares que frecuentas, tus rutas y los espacios de encuentro que pueden revelar una foto o una convocatoria.",
+        "en": "Places you frequent, routes and meeting locations that a photo or invitation could reveal."
+      }
+    },
+    {
+      "@id": "id:CDA-014",
+      "@type": "CDA",
+      "label": {
+        "es": "Canales de difusión y redes sociales",
+        "en": "Broadcast channels and social media"
+      },
+      "description": {
+        "es": "El control de tus perfiles y de quién puede publicar en ellos, así como el vínculo entre tu identidad y tu actividad pública.",
+        "en": "Control of your profiles and publishing permissions, and the link between your identity and public activity."
+      }
+    },
+    {
+      "@id": "id:CDA-015",
+      "@type": "CDA",
+      "label": {
+        "es": "Demos de proyectos para clientes",
+        "en": "Client project demos"
+      },
+      "description": {
+        "es": "Las versiones de prueba que compartes con clientes y la información del proyecto que se puede consultar en ellas.",
+        "en": "Trial versions you share with clients and the project information accessible through them."
+      }
+    },
+    {
+      "@id": "id:CDA-016",
+      "@type": "CDA",
+      "label": {
+        "es": "Acceso remoto al entorno de programación",
+        "en": "Remote access to the development environment"
+      },
+      "description": {
+        "es": "Las sesiones y túneles que permiten usar tu editor y acceder a los archivos de trabajo desde otro equipo.",
+        "en": "Sessions and tunnels that let you use your editor and access working files from another computer."
+      }
+    },
+    {
+      "@id": "id:CDA-017",
+      "@type": "CDA",
+      "label": {
+        "es": "Claves de acceso a repositorios",
+        "en": "Repository access keys"
+      },
+      "description": {
+        "es": "Las claves SSH y las autorizaciones que permiten consultar o modificar el código de tus proyectos y los de tus clientes.",
+        "en": "SSH keys and permissions to view or modify code in your own and your clients’ projects."
+      }
+    },
+    {
+      "@id": "id:CDA-018",
+      "@type": "CDA",
+      "label": {
+        "es": "Red local del negocio (LAN y Wi-Fi)",
+        "en": "Business network (LAN and Wi-Fi)"
+      },
+      "description": {
+        "es": "La red que conecta los equipos del negocio, el acceso a esos equipos y la configuración del router.",
+        "en": "The network connecting business devices, access to those devices and router settings."
+      }
+    },
+    {
+      "@id": "id:CDA-019",
+      "@type": "CDA",
+      "label": {
+        "es": "Caja y sistema de ventas",
+        "en": "Cash register and sales system"
+      },
+      "description": {
+        "es": "Los registros de ventas y los permisos para cobrar, cambiar precios, autorizar devoluciones o administrar la caja.",
+        "en": "Sales records and permissions to take payments, change prices, issue refunds or manage the register."
+      }
+    },
+    {
+      "@id": "id:CDA-020",
+      "@type": "CDA",
+      "label": {
+        "es": "Pedidos y datos de entrega",
+        "en": "Orders and delivery details"
+      },
+      "description": {
+        "es": "Los datos de cada pedido, incluidos los nombres, teléfonos y domicilios que necesitas para realizar las entregas.",
+        "en": "Order data, including names, phone numbers and addresses needed for deliveries."
+      }
+    }
+  ]
+}

@@ -65,7 +65,10 @@ is an external use case, not an implementation task here.
 - [x] Validate a minimal graph offline using the local context. Confirm JSON
   Schema checks structure, SHACL checks graph constraints, and invalid inputs
   fail as expected. Record commands and results.
-- [ ] Test fictional profiles, activities, five assets and six candidate routes.
+- [x] Migrate the [MVP 0 source](archive/cyberpapayas/README.md) into local
+  [CDP, CDAC and CDA drafts](pilot/catalogs/README.md) and reconcile links.
+- [ ] Review six vector candidates against the migrated assets before
+  creating CDAV records. Test approved links against the real drafts.
   Verify two assets can reference one vector without duplicating it.
   Compare the expanded RDF links with the intended source and target IDs.
   Verify that an unmapped pair stays unknown. Review whether a controlled
@@ -79,7 +82,7 @@ is an external use case, not an implementation task here.
 - [ ] Confirm redistribution rights and obtain explicit publication approval.
 - [ ] Verify restoration from a fresh remote clone before any source retirement.
 
-## 4. Pilot migration of the three existing catalogs
+## 4. Review the source catalogs for distribution and further migration
 
 - [ ] Inventory CyberPapayas assets, weaknesses, and countermeasures. Verify
   provenance and permission for CC0 redistribution before importing material.

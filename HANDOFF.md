@@ -4,16 +4,12 @@ Updated: 2026-12-23
 
 ## Current focus
 
-The [contract implementation](.beans/knowledge-21ii--implement-and-verify-the-reviewed-rdf-contract.md)
-passed the offline fixture suite. See the
-[installation and validation instructions](proposals/pilot-validation.md).
-
-[OpenCode proposal search](.beans/knowledge-qj37--expose-memsearch-to-project-opencode-agents.md)
-is available to agents reviewing the contract.
+The [three local drafts](pilot/catalogs/README.md) passed the
+[offline checks](proposals/pilot-validation.md) against the MVP 0 snapshot.
 
 ## Next action
 
-Confirm permission to publish the [MVP 0 backup](archive/cyberpapayas/README.md).
-See [local verification](.beans/knowledge-jxgd--preserve-the-cyberpapayas-source-snapshot-locally.md).
-Keep the site originals until remote restoration and consumer migration
-are verified. Catalog population remains paused for review.
+Review the [six candidate vectors](.beans/knowledge-7bwd--draft-six-candidate-interaction-routes-for-the-pil.md)
+with the owner. Wait for explicit approval before creating CDAV records
+or asset–vector mappings. Keep the site originals until remote restoration
+and consumer migration are verified.

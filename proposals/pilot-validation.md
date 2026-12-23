@@ -22,7 +22,8 @@ interpreter without shell activation.
 .\.venv\Scripts\python.exe pilot/validate.py
 ```
 
-The command exits zero when the positive and negative tests all pass.
+The command also checks the [draft catalogs](../pilot/catalogs/README.md)
+against the archive in a separate graph. It exits zero when all tests pass.
 It loads [fictional fixtures](../pilot/fixtures/) from disk, validates
 compact records and checks IDs across files before RDF expansion. The
 validator resolves the approved relative context against each file and
