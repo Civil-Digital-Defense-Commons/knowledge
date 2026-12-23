@@ -64,6 +64,9 @@ the original sources visible.
 
 ## Reuse and credit
 
+The [CyberPapayas archive](archive/cyberpapayas/README.md) preserves external
+source files under their original terms, outside the dedication below.
+
 We dedicate our original contributions to this repository under
 [CC0 1.0 Universal](LICENSE). You may copy, adapt, redistribute, and use
 them commercially without asking permission or providing attribution.

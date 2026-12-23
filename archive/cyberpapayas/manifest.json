@@ -1,0 +1,43 @@
+{
+  "source": "https://github.com/CyberPapayas/cyberpapayas.github.io",
+  "commit": "53685a061e334b4660f745d1e11b1984ca36a20d",
+  "archivedOn": "2026-12-23",
+  "sourceLicense": "NOASSERTION",
+  "files": [
+    {
+      "path": "src/data/cda.json",
+      "bytes": 6875,
+      "sha256": "b0cc8abae04463bcce8e987c6362b0deecff05ec59deebaf88fdf5bea879dece"
+    },
+    {
+      "path": "src/data/cdc.json",
+      "bytes": 19822,
+      "sha256": "39aa70d899de2f8bff56a20f660a9c69402b5dae60e58e29aa9b0f01f90cff2e"
+    },
+    {
+      "path": "src/data/cdw.json",
+      "bytes": 20323,
+      "sha256": "8ccb35abac02a04f7e4741721185cd8ef912620e3f4f9679ffffec0b93ce3045"
+    },
+    {
+      "path": "src/data/diagnostic-version.ts",
+      "bytes": 49,
+      "sha256": "71ef0b3cda189938541f2e8f1afe27bbb346cd08f3afdea9d28e9400b2151edc"
+    },
+    {
+      "path": "src/data/diagnostic.ts",
+      "bytes": 377,
+      "sha256": "3aeef7a94d3303fb0a6fd3aeea764229a550f2a39aeed7eaea6e9f85679c63dd"
+    },
+    {
+      "path": "src/data/diagnostico.json",
+      "bytes": 26717,
+      "sha256": "6259902ae37a82eaa0d866f4ec215939dcb8b91b805e4dc60bc242d7fb7747eb"
+    },
+    {
+      "path": "src/data/escenarios.json",
+      "bytes": 4763,
+      "sha256": "5d6b2afab951b06702df312094612beac976d724cf1c5f8691b7c1cc26ce57f3"
+    }
+  ]
+}

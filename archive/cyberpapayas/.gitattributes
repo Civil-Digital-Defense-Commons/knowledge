@@ -1,0 +1,1 @@
+src/data/** -text -filter -ident -working-tree-encoding

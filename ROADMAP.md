@@ -72,6 +72,13 @@ is an external use case, not an implementation task here.
   list suffices before proposing CDAV as a catalog.
 - [ ] Identify the validated artifact and request review before distribution.
 
+## MVP 0 · Preserve the original sources before migration
+
+- [x] Verify the [local snapshot](archive/cyberpapayas/README.md) against
+  the pinned source revision and test restoration.
+- [ ] Confirm redistribution rights and obtain explicit publication approval.
+- [ ] Verify restoration from a fresh remote clone before any source retirement.
+
 ## 4. Pilot migration of the three existing catalogs
 
 - [ ] Inventory CyberPapayas assets, weaknesses, and countermeasures. Verify

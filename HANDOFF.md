@@ -13,5 +13,7 @@ is available to agents reviewing the contract.
 
 ## Next action
 
-Review the implementation and recorded evidence before starting catalog
-population.
+Confirm permission to publish the [MVP 0 backup](archive/cyberpapayas/README.md).
+See [local verification](.beans/knowledge-jxgd--preserve-the-cyberpapayas-source-snapshot-locally.md).
+Keep the site originals until remote restoration and consumer migration
+are verified. Catalog population remains paused for review.
