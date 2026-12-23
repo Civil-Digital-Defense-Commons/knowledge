@@ -1,0 +1,5 @@
+[milvus]
+collection = "cddc_knowledge"
+
+[plugins.opencode.summarize]
+enabled = false

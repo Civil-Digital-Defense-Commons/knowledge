@@ -37,6 +37,11 @@
 
 ## Session continuity
 
+- OpenCode agents can use MemSearch for background on proposals. From the
+  repository root, run `memsearch index proposals` to refresh the index
+  and `memsearch search "query"` to find passages. Read the cited source
+  and check Beans for current status and review decisions.
+
 - When resuming work, read [HANDOFF.md](HANDOFF.md), check `git status`,
   then `beans list -s in-progress`. If none apply, use `beans list --ready`.
   Read only relevant tasks with `beans show <id>` and follow their links.
