@@ -28,13 +28,20 @@ class MigrationTests(unittest.TestCase):
         diagnostic = read_json(source / "diagnostico.json")
         assets = read_json(source / "cda.json")["assets"]
         documents = []
-        for kind in ("CDP", "CDAC", "CDA"):
+        for kind in TYPES:
             path = ROOT / "catalogs" / f"{kind}.jsonld"
             doc = read_json(path)
             self.assertTrue(all(n["@type"] == kind for n in doc["@graph"]))
             documents.append((path, doc))
         graph = expand(documents)
         check_graph(graph)
+        vectors = set(graph.subjects(RDF.type, V.CDAV))
+        self.assertEqual(len(vectors), 6)
+        for lang in ("es", "en"):
+            labels = {str(label) for vector in vectors
+                      for label in graph.objects(vector, RDFS.label)
+                      if label.language == lang}
+            self.assertEqual(len(labels), len(vectors))
 
         def expected(kind, labels):
             # Initial provisional IDs follow the immutable snapshot's order.

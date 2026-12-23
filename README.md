@@ -24,6 +24,10 @@ CyberPapayas is the founding project and an intended first user.
 
 ## Design principles
 
+**Start with the human experience, then model the domain.** Ask what
+someone needs to understand, how they would describe it, and what decision
+the answer supports. Choose the smallest model that answers that question.
+
 **Model what is necessary, not everything that is possible.** Before adding a
 catalog or a relationship, identify a real question it helps someone answer.
 

@@ -4,12 +4,13 @@ Updated: 2026-12-23
 
 ## Current focus
 
-The [three local drafts](pilot/catalogs/README.md) passed the
-[offline checks](proposals/pilot-validation.md) against the MVP 0 snapshot.
+The [four local drafts](pilot/catalogs/README.md) passed the
+[offline checks](proposals/pilot-validation.md). The six CDAV channels
+are new pilot concepts; the other three catalogs come from MVP 0.
 
 ## Next action
 
-Review the [six candidate vectors](.beans/knowledge-7bwd--draft-six-candidate-interaction-routes-for-the-pil.md)
-with the owner. Wait for explicit approval before creating CDAV records
-or asset–vector mappings. Keep the site originals until remote restoration
-and consumer migration are verified.
+Recheck the [candidate pairs](.beans/knowledge-9f5i--map-pilot-assets-to-applicable-routes.md)
+against the [direct exposure rule](ARCHITECTURE.md#direct-exposure-only).
+Wait for owner review before adding links.
+Keep the site originals until remote restoration and migration are verified.

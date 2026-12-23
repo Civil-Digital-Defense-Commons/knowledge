@@ -1,0 +1,77 @@
+{
+  "@context": "../contexts/mvp1-v0.1.jsonld",
+  "@graph": [
+    {
+      "@id": "id:CDAV-001",
+      "@type": "CDAV",
+      "label": {
+        "es": "Mensajería instantánea",
+        "en": "Instant messaging"
+      },
+      "description": {
+        "es": "Conversaciones por chat individual o de grupo, incluidos mensajes directos y notas de voz. Una llamada en vivo desde la misma aplicación se clasifica como llamada de voz.",
+        "en": "One-to-one or group chats, including direct messages and voice notes. A live call in the same app counts as a voice call."
+      }
+    },
+    {
+      "@id": "id:CDAV-002",
+      "@type": "CDAV",
+      "label": {
+        "es": "Correo electrónico",
+        "en": "Email"
+      },
+      "description": {
+        "es": "Mensajes enviados a una dirección de correo, incluidos sus enlaces y archivos adjuntos. Aquí importa el mensaje, no la cuenta que se quiere proteger.",
+        "en": "Messages sent to an email address, including links and attachments. The channel is the message delivery service, distinct from the account being protected."
+      }
+    },
+    {
+      "@id": "id:CDAV-003",
+      "@type": "CDAV",
+      "label": {
+        "es": "Llamadas de voz",
+        "en": "Voice calls"
+      },
+      "description": {
+        "es": "Llamadas de audio por teléfono o por una aplicación, incluidas las automatizadas. Una nota de voz enviada en un chat pertenece a mensajería instantánea.",
+        "en": "Audio calls by phone or through an app, including automated calls. A voice note sent in a chat belongs to instant messaging."
+      }
+    },
+    {
+      "@id": "id:CDAV-004",
+      "@type": "CDAV",
+      "label": {
+        "es": "Mensajes de texto (SMS)",
+        "en": "Text messages (SMS)"
+      },
+      "description": {
+        "es": "Mensajes enviados por el servicio SMS de una línea móvil, como un código de verificación. No todo mensaje que aparece en la misma aplicación se envía por SMS.",
+        "en": "Messages delivered through a mobile line’s SMS service, such as a verification code. Not every message shown in the same app uses SMS."
+      }
+    },
+    {
+      "@id": "id:CDAV-005",
+      "@type": "CDAV",
+      "label": {
+        "es": "Redes sociales",
+        "en": "Social media"
+      },
+      "description": {
+        "es": "Interacciones mediante perfiles, publicaciones, comentarios o etiquetas visibles para una audiencia. Los mensajes directos de la misma red pertenecen a mensajería instantánea.",
+        "en": "Interactions through profiles, posts, comments or tags visible to an audience. Direct messages on the same platform belong to instant messaging."
+      }
+    },
+    {
+      "@id": "id:CDAV-006",
+      "@type": "CDAV",
+      "label": {
+        "es": "Acceso físico",
+        "en": "Physical access"
+      },
+      "description": {
+        "es": "Interacción que requiere estar junto al dispositivo o tenerlo en las manos, como leer su pantalla. Recibir una llamada a distancia no implica acceso físico al teléfono de otra persona.",
+        "en": "An interaction that requires proximity to or possession of a device, such as reading its screen. Calling someone remotely does not imply physical access to their phone."
+      }
+    }
+  ]
+}

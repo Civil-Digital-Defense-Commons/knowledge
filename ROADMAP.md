@@ -67,8 +67,9 @@ is an external use case, not an implementation task here.
   fail as expected. Record commands and results.
 - [x] Migrate the [MVP 0 source](archive/cyberpapayas/README.md) into local
   [CDP, CDAC and CDA drafts](pilot/catalogs/README.md) and reconcile links.
-- [ ] Review six vector candidates against the migrated assets before
-  creating CDAV records. Test approved links against the real drafts.
+- [x] Draft [six interaction channels](pilot/catalogs/CDAV.jsonld) using
+  everyday language and distinguish overlapping app features.
+- [ ] Review asset–vector mappings and test approved links against the drafts.
   Verify two assets can reference one vector without duplicating it.
   Compare the expanded RDF links with the intended source and target IDs.
   Verify that an unmapped pair stays unknown. Review whether a controlled

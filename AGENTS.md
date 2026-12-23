@@ -96,7 +96,8 @@
 ## Design principles
 
 - Apply the [design principles](README.md#design-principles). State the
-  reuse case before adding a catalog or relationship.
+  user's question in everyday language and the reuse case before adding
+  a catalog or relationship.
 - Treat available time, budget, and technical experience as application filters,
   never as catalogs or CDX records. Distinguish a measure's prerequisites from
   a person's resources. Do not invent costs, durations, or skill ratings.

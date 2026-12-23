@@ -31,10 +31,26 @@ CDAC --involvesAsset---------------> CDA
 CDA  --potentiallyExposedThrough---> CDAV
 ```
 
+For this pilot, a Civil Digital Attack Vector (CDAV) is a channel or means
+of interaction through which a threat could affect an asset. Classify the
+interaction, not the brand. See the [channel examples](pilot/catalogs/README.md#channel-examples).
+
 Each attack vector (CDAV) is a reusable concept with its own provisional
 `@id` and explicit `@type`. Link to it by ID. A route such as physical
 access can apply to several assets. A linked pair means possible relevance,
 not confirmed exposure. A missing pair means unknown.
+
+### Direct exposure only
+
+Use `potentiallyExposedThrough` only when the interaction itself can reach
+the asset under consideration. If another asset, decision or action must
+intervene, represent each step explicitly before deriving an indirect path.
+Never store the shortcut as a direct link. This predicate is not transitive.
+
+For example, a chat can carry a payment request. Moving funds requires a
+separate authorization. The request alone does not justify a direct link
+from funds to instant messaging. The pilot cannot yet represent that
+authorization step. Leave the pair unmapped until the path can be described.
 
 Do not encode a vector in a scenario ID or substitute a threat for a vector.
 Scenarios (CDRS), threats (CDT), weaknesses (CDW), other domain types,
